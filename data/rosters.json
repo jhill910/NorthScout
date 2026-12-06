@@ -1,34 +1,14 @@
 {
   "Chicago Bears": {
-    "Aaron Donald": {
-      "count": 49,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06"
-    },
-    "Aaron Donald's": {
-      "count": 4,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
-    "Aaron Glenn": {
-      "count": 28,
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-10-06"
-    },
-    "Aaron Rodgers": {
-      "count": 24,
-      "first_seen": "2026-09-10",
-      "last_seen": "2026-10-06"
-    },
     "Adam Belmares": {
       "count": 432,
       "first_seen": "2026-09-28",
       "last_seen": "2026-11-09"
     },
     "After School Matters": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Alejandro Gonzalez": {
       "count": 214,
@@ -41,14 +21,14 @@
       "last_seen": "2026-10-22"
     },
     "Alison Talavera": {
-      "count": 130,
+      "count": 131,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Allison Talavera": {
-      "count": 130,
+      "count": 131,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Amundsen High School": {
       "count": 214,
@@ -56,24 +36,14 @@
       "last_seen": "2026-10-22"
     },
     "Andre Swift": {
-      "count": 595,
+      "count": 596,
       "first_seen": "2026-09-04",
-      "last_seen": "2026-12-05"
-    },
-    "Andy Dalton": {
-      "count": 28,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
-    },
-    "Arch Manning": {
-      "count": 5,
-      "first_seen": "2026-09-13",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Armed Forces": {
-      "count": 70,
+      "count": 71,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "As Tyson Bagent": {
       "count": 131,
@@ -86,9 +56,9 @@
       "last_seen": "2026-10-17"
     },
     "Bears-Jaguars Dec": {
-      "count": 23,
+      "count": 24,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Beau Garner": {
       "count": 112,
@@ -96,19 +66,14 @@
       "last_seen": "2026-10-29"
     },
     "Ben Johnson": {
-      "count": 3687,
+      "count": 3695,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Ben Johnson's": {
       "count": 152,
       "first_seen": "2026-09-11",
       "last_seen": "2026-10-27"
-    },
-    "Bijan Robinson": {
-      "count": 5,
-      "first_seen": "2026-09-30",
-      "last_seen": "2026-10-06"
     },
     "Black Community": {
       "count": 128,
@@ -120,11 +85,6 @@
       "first_seen": "2026-09-03",
       "last_seen": "2026-10-08"
     },
-    "Both Otis Wilson": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Bournemouth Pier": {
       "count": 127,
       "first_seen": "2026-10-06",
@@ -135,60 +95,40 @@
       "first_seen": "2026-09-08",
       "last_seen": "2026-11-12"
     },
-    "Brian Branch": {
-      "count": 8,
-      "first_seen": "2026-09-12",
-      "last_seen": "2026-10-06"
-    },
-    "Brian Flores": {
-      "count": 74,
-      "first_seen": "2026-09-16",
-      "last_seen": "2026-10-06"
-    },
     "Brielle Rosemond": {
-      "count": 115,
+      "count": 116,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-05"
-    },
-    "Bryce Young": {
-      "count": 47,
-      "first_seen": "2026-09-10",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Buddy Johnson": {
-      "count": 264,
+      "count": 265,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "C.J. Hanson": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Cairo Santos": {
-      "count": 480,
+      "count": 482,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Caleb Cares": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Caleb Williams": {
-      "count": 4732,
+      "count": 4740,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Caleb Williams Preparing": {
-      "count": 31,
+      "count": 32,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05"
-    },
-    "Cam Ward": {
-      "count": 4,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Cardiff Castle": {
       "count": 131,
@@ -200,20 +140,10 @@
       "first_seen": "2026-09-22",
       "last_seen": "2026-11-10"
     },
-    "CeeDee Lamb": {
-      "count": 6,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
-    },
     "Celebrating Women": {
-      "count": 138,
+      "count": 140,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
-    },
-    "Chasing Records The": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "ChicagoBears.com. En": {
       "count": 208,
@@ -246,29 +176,24 @@
       "last_seen": "2026-10-10"
     },
     "Cole Kmet": {
-      "count": 471,
+      "count": 474,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
-    },
-    "College NIL Deals": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Collin Wehr": {
-      "count": 68,
+      "count": 69,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Collin Wehr Scholarship": {
-      "count": 68,
+      "count": 69,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Colston Loveland": {
-      "count": 333,
+      "count": 337,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Common Market": {
       "count": 133,
@@ -281,19 +206,9 @@
       "last_seen": "2026-10-14"
     },
     "D'Andre Swift": {
-      "count": 596,
+      "count": 597,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
-    },
-    "D'Marco Jackson": {
-      "count": 21,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
-    },
-    "Dan Campbell": {
-      "count": 19,
-      "first_seen": "2026-09-08",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Daniel Hardy": {
       "count": 96,
@@ -301,54 +216,34 @@
       "last_seen": "2026-10-09"
     },
     "Darnell Wright": {
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Dayo Odeyingbo": {
       "count": 156,
       "first_seen": "2026-09-03",
       "last_seen": "2026-12-01"
     },
-    "Death Leagues": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Dennis Allen": {
-      "count": 978,
+      "count": 980,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Dillon Thieneman": {
       "count": 395,
       "first_seen": "2026-09-03",
       "last_seen": "2026-11-06"
     },
-    "Dillon Thieneman's": {
-      "count": 4,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
-    },
     "Disrupter. Spark": {
-      "count": 95,
+      "count": 96,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-05"
-    },
-    "Dohnte Meyers": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Downtown Lake Forest": {
       "count": 131,
       "first_seen": "2026-10-17",
       "last_seen": "2026-11-30"
-    },
-    "Dr. Christopher Davis": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Dream Summit Experience": {
       "count": 128,
@@ -361,9 +256,9 @@
       "last_seen": "2026-10-22"
     },
     "Dutchman Heating": {
-      "count": 53,
+      "count": 54,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "EMT Michael": {
       "count": 129,
@@ -371,9 +266,9 @@
       "last_seen": "2026-11-26"
     },
     "Earnest Brown IV": {
-      "count": 91,
+      "count": 92,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Either Tyson Bagent": {
       "count": 116,
@@ -381,24 +276,19 @@
       "last_seen": "2026-11-10"
     },
     "Elijah Hicks": {
-      "count": 132,
+      "count": 133,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Elk Grove Village": {
-      "count": 135,
+      "count": 136,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-05"
-    },
-    "Ellen Manning": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Evanston Township": {
-      "count": 115,
+      "count": 116,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Famer Mike Ditka": {
       "count": 131,
@@ -406,74 +296,49 @@
       "last_seen": "2026-11-22"
     },
     "Famers. But": {
-      "count": 70,
+      "count": 71,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
-    },
-    "FanDuel Sportsbook": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Fantasy Football": {
-      "count": 7,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Fast Facts": {
-      "count": 315,
+      "count": 317,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "FedEx Air": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Flag Football": {
-      "count": 141,
+      "count": 143,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Flag Football Tour": {
-      "count": 85,
+      "count": 86,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-05"
-    },
-    "Fred Zinkie": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Game-changer. There": {
-      "count": 95,
+      "count": 96,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Garrett Bradbury": {
       "count": 106,
       "first_seen": "2026-09-10",
       "last_seen": "2026-10-18"
     },
-    "Garrett Wilson": {
-      "count": 27,
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-10-06"
-    },
     "Gary Fencik": {
       "count": 113,
       "first_seen": "2026-09-23",
       "last_seen": "2026-10-30"
     },
-    "Geno Smith's": {
-      "count": 26,
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-10-06"
-    },
     "George H. McCaskey": {
-      "count": 175,
+      "count": 176,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Gervon Dexter Sr": {
       "count": 199,
@@ -496,19 +361,14 @@
       "last_seen": "2026-10-14"
     },
     "Great Britain": {
-      "count": 38,
+      "count": 39,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Ground Player": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
-    },
-    "Halas Intrigue": {
-      "count": 261,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Hallmark Channel": {
       "count": 514,
@@ -541,9 +401,9 @@
       "last_seen": "2026-10-17"
     },
     "Historical Content": {
-      "count": 70,
+      "count": 71,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "History Platform": {
       "count": 66,
@@ -556,44 +416,34 @@
       "last_seen": "2026-12-01"
     },
     "How Phoebe Schecter": {
-      "count": 38,
+      "count": 39,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-05"
-    },
-    "Humann. For": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "IR The": {
-      "count": 249,
+      "count": 251,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
-    },
-    "Ian Rapoport. Against": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "In Ben Johnson": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Injured. Additionally": {
-      "count": 246,
+      "count": 247,
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Insane. Rome Odunze's": {
-      "count": 24,
+      "count": 25,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Inside Rome Odunze's": {
-      "count": 24,
+      "count": 25,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Iron Mike": {
       "count": 139,
@@ -605,45 +455,20 @@
       "first_seen": "2026-10-06",
       "last_seen": "2026-11-16"
     },
-    "Ja'Marr Chase": {
-      "count": 11,
-      "first_seen": "2026-09-26",
-      "last_seen": "2026-10-06"
-    },
     "Jack Sanborn": {
       "count": 100,
       "first_seen": "2026-09-03",
       "last_seen": "2026-10-10"
     },
-    "Jahmyr Gibbs": {
-      "count": 31,
-      "first_seen": "2026-09-14",
-      "last_seen": "2026-10-06"
-    },
-    "Jalen Hurts": {
-      "count": 63,
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-10-06"
-    },
-    "Jalen Hurts Sirianni": {
-      "count": 25,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
-    },
     "James Lynch": {
-      "count": 218,
+      "count": 219,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "James Lynch Defensive": {
-      "count": 91,
+      "count": 92,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-05"
-    },
-    "Jared Goff": {
-      "count": 25,
-      "first_seen": "2026-09-08",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Jasmine Baker": {
       "count": 97,
@@ -656,94 +481,59 @@
       "last_seen": "2026-10-16"
     },
     "Jaylon Johnson": {
-      "count": 80,
+      "count": 81,
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jeffery Simmons": {
-      "count": 1052,
+      "count": 1066,
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jeffery Simmons In": {
-      "count": 88,
+      "count": 89,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jeffery Simmons The": {
-      "count": 105,
+      "count": 106,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jeffery Simmons When": {
-      "count": 103,
+      "count": 104,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-05"
-    },
-    "Jeremy Ruckert": {
-      "count": 26,
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Joe Thuney": {
       "count": 136,
       "first_seen": "2026-09-03",
       "last_seen": "2026-10-17"
     },
-    "Joey Porter Jr": {
-      "count": 23,
-      "first_seen": "2026-09-25",
-      "last_seen": "2026-10-06"
-    },
     "Jonah Jackson": {
-      "count": 133,
+      "count": 134,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-05"
-    },
-    "Jonathan Greenard": {
-      "count": 3,
-      "first_seen": "2026-09-26",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Jordan Howard": {
       "count": 113,
       "first_seen": "2026-09-23",
       "last_seen": "2026-10-30"
     },
-    "Jordan Love's": {
-      "count": 7,
-      "first_seen": "2026-09-10",
-      "last_seen": "2026-10-06"
-    },
-    "Jordan McFadden": {
-      "count": 14,
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-10-06"
-    },
     "Josh Blackwell": {
-      "count": 185,
+      "count": 186,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Josie Borkowski": {
-      "count": 109,
+      "count": 110,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jugador Ofensivo": {
       "count": 105,
       "first_seen": "2026-09-16",
       "last_seen": "2026-10-23"
-    },
-    "Justin Boone": {
-      "count": 14,
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-10-06"
-    },
-    "Justin Fields": {
-      "count": 31,
-      "first_seen": "2026-09-10",
-      "last_seen": "2026-10-06"
     },
     "Kaden Davis": {
       "count": 252,
@@ -760,20 +550,10 @@
       "first_seen": "2026-09-03",
       "last_seen": "2026-11-06"
     },
-    "Keenum. Squeeze": {
-      "count": 21,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
-    },
-    "Kenneth Walker III": {
-      "count": 6,
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-10-06"
-    },
     "Kentavius Street": {
-      "count": 91,
+      "count": 92,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Kerra-Elizabeth Serrette": {
       "count": 107,
@@ -781,9 +561,9 @@
       "last_seen": "2026-11-07"
     },
     "Kicker Cairo Santos": {
-      "count": 126,
+      "count": 127,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Kyle Hergel": {
       "count": 115,
@@ -791,39 +571,19 @@
       "last_seen": "2026-10-29"
     },
     "Kyle Monangai": {
-      "count": 724,
+      "count": 727,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-05"
-    },
-    "Kyle Monangai's": {
-      "count": 4,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Kyler Gordon": {
-      "count": 723,
+      "count": 724,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Kyler Gordon's": {
       "count": 109,
       "first_seen": "2026-10-01",
       "last_seen": "2026-11-06"
-    },
-    "LT Braxton Jones": {
-      "count": 22,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
-    },
-    "Lady Phoenix": {
-      "count": 17,
-      "first_seen": "2026-09-30",
-      "last_seen": "2026-10-06"
-    },
-    "Lamar Jackson": {
-      "count": 71,
-      "first_seen": "2026-09-13",
-      "last_seen": "2026-10-06"
     },
     "Larry Mayer": {
       "count": 171,
@@ -841,9 +601,9 @@
       "last_seen": "2026-10-17"
     },
     "Linebacker T.J. Edwards": {
-      "count": 116,
+      "count": 117,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Logan Jones": {
       "count": 96,
@@ -851,9 +611,9 @@
       "last_seen": "2026-10-09"
     },
     "Luther Burden III": {
-      "count": 292,
+      "count": 294,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Malik Muhammad": {
       "count": 272,
@@ -870,20 +630,10 @@
       "first_seen": "2026-09-03",
       "last_seen": "2026-11-12"
     },
-    "Mariachi Herencia": {
-      "count": 17,
-      "first_seen": "2026-09-30",
-      "last_seen": "2026-10-06"
-    },
     "Martha Firestone Ford": {
-      "count": 29,
+      "count": 30,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05"
-    },
-    "Matt LaFleur": {
-      "count": 18,
-      "first_seen": "2026-09-25",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Matt Suhey": {
       "count": 109,
@@ -905,15 +655,10 @@
       "first_seen": "2026-10-10",
       "last_seen": "2026-11-23"
     },
-    "Micah Parsons": {
-      "count": 4,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Mike Ditka": {
-      "count": 621,
+      "count": 623,
       "first_seen": "2026-10-09",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Mike Ditka When": {
       "count": 131,
@@ -925,55 +670,25 @@
       "first_seen": "2026-10-09",
       "last_seen": "2026-11-22"
     },
-    "Mike Martz": {
-      "count": 17,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
-    },
-    "Mike McCarthy": {
-      "count": 9,
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-10-06"
-    },
     "Military Content": {
-      "count": 180,
+      "count": 182,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-05"
-    },
-    "Minkah Fitzpatrick": {
-      "count": 6,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Mississippi State": {
-      "count": 88,
+      "count": 89,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-05"
-    },
-    "Mitchell Trubisky": {
-      "count": 3,
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-10-06"
-    },
-    "Monangai Shines": {
-      "count": 4,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Montez Sweat": {
-      "count": 467,
+      "count": 470,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Month Performing": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
-    },
-    "More Following": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Moriah Herr": {
       "count": 111,
@@ -981,14 +696,9 @@
       "last_seen": "2026-11-01"
     },
     "Mrs. Ford": {
-      "count": 29,
+      "count": 30,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05"
-    },
-    "Myles Garrett": {
-      "count": 11,
-      "first_seen": "2026-09-14",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Neville Gallimore": {
       "count": 427,
@@ -1000,11 +710,6 @@
       "first_seen": "2026-09-22",
       "last_seen": "2026-12-01"
     },
-    "Nick Sirianni": {
-      "count": 34,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
-    },
     "Noah Sewell": {
       "count": 280,
       "first_seen": "2026-09-03",
@@ -1014,11 +719,6 @@
       "count": 133,
       "first_seen": "2026-10-19",
       "last_seen": "2026-12-03"
-    },
-    "OK Why": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Official History Partner": {
       "count": 66,
@@ -1030,35 +730,30 @@
       "first_seen": "2026-09-03",
       "last_seen": "2026-10-14"
     },
-    "Otis Wilson": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Ozzy Trapilo": {
       "count": 308,
       "first_seen": "2026-09-03",
       "last_seen": "2026-10-31"
     },
     "PNC Bank": {
-      "count": 294,
+      "count": 296,
       "first_seen": "2026-09-15",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "PNC The": {
-      "count": 294,
+      "count": 296,
       "first_seen": "2026-09-15",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "PNC. From Nov": {
-      "count": 53,
+      "count": 54,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "PNC. From Oct": {
-      "count": 135,
+      "count": 136,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "PNC. The": {
       "count": 106,
@@ -1070,45 +765,30 @@
       "first_seen": "2026-10-10",
       "last_seen": "2026-11-23"
     },
-    "Pat Ryan": {
-      "count": 14,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-06"
-    },
     "Paul Edinger": {
       "count": 113,
       "first_seen": "2026-09-23",
       "last_seen": "2026-10-30"
     },
     "Peanut' Tillman": {
-      "count": 68,
+      "count": 69,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Phoebe Schecter": {
-      "count": 38,
+      "count": 39,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-05"
-    },
-    "Power Rankings": {
-      "count": 36,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Press Taylor": {
-      "count": 696,
+      "count": 697,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Prospect High School": {
       "count": 114,
       "first_seen": "2026-09-18",
       "last_seen": "2026-10-27"
-    },
-    "Quarterback Case Keenum": {
-      "count": 20,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
     },
     "Quarterback Tyson Bagent": {
       "count": 97,
@@ -1121,69 +801,44 @@
       "last_seen": "2026-10-08"
     },
     "RCD Espanyol": {
-      "count": 46,
+      "count": 48,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "RG Jonah Jackson": {
-      "count": 133,
+      "count": 134,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-05"
-    },
-    "RJ Harvey": {
-      "count": 8,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
-    },
-    "Reasons Why": {
-      "count": 12,
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Receiver Rome Odunze": {
-      "count": 170,
+      "count": 171,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Richard Hightower": {
-      "count": 508,
+      "count": 509,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-05"
-    },
-    "Robert Saleh": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Roberto Garza": {
-      "count": 159,
+      "count": 161,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-05"
-    },
-    "Rock Ya-Sin": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Roger Goodell": {
-      "count": 41,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Rome Odunze": {
-      "count": 834,
+      "count": 837,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Roosevelt. Talavera": {
-      "count": 130,
+      "count": 131,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Roschon Johnson": {
-      "count": 29,
+      "count": 30,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Rosevelt Colvin": {
       "count": 113,
@@ -1191,9 +846,9 @@
       "last_seen": "2026-10-30"
     },
     "Ryan Poles": {
-      "count": 434,
+      "count": 435,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Saint Charles North": {
       "count": 105,
@@ -1201,54 +856,29 @@
       "last_seen": "2026-10-18"
     },
     "Salvon Ahmed": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Sam Roush": {
-      "count": 735,
+      "count": 736,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
-    },
-    "Saquon Barkley": {
-      "count": 18,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
-    },
-    "Saquon Barkley's": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Schurz High School": {
-      "count": 130,
+      "count": 131,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Scott Daly": {
       "count": 152,
       "first_seen": "2026-09-22",
       "last_seen": "2026-10-29"
     },
-    "Scott Pianowski": {
-      "count": 15,
-      "first_seen": "2026-09-13",
-      "last_seen": "2026-10-06"
-    },
-    "Scott Van Pelt": {
-      "count": 21,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
-    },
-    "Sean McVay": {
-      "count": 29,
-      "first_seen": "2026-09-14",
-      "last_seen": "2026-10-06"
-    },
     "Service Award": {
-      "count": 89,
+      "count": 90,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Shemar Turner": {
       "count": 301,
@@ -1261,9 +891,9 @@
       "last_seen": "2026-11-19"
     },
     "Shur-Way Movers": {
-      "count": 112,
+      "count": 113,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Skydance Sports": {
       "count": 167,
@@ -1276,9 +906,9 @@
       "last_seen": "2026-10-22"
     },
     "Small Business All-Pros": {
-      "count": 294,
+      "count": 296,
       "first_seen": "2026-09-15",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Sophia's Cleaning Service": {
       "count": 106,
@@ -1286,24 +916,19 @@
       "last_seen": "2026-10-22"
     },
     "South Side": {
-      "count": 35,
+      "count": 36,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Spain Flag": {
-      "count": 127,
+      "count": 128,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "St. Ignatius": {
-      "count": 109,
+      "count": 110,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-05"
-    },
-    "St. Louis": {
-      "count": 15,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "State University": {
       "count": 94,
@@ -1311,94 +936,29 @@
       "last_seen": "2026-10-08"
     },
     "Stephen Carlson": {
-      "count": 91,
+      "count": 92,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-05"
-    },
-    "Sterling Shepard": {
-      "count": 26,
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-10-06"
-    },
-    "Sunda. It": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "T.J. Edwards": {
-      "count": 305,
+      "count": 307,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
-    },
-    "Texas Longhorns Network": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Thanksgiving Less": {
-      "count": 35,
+      "count": 36,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "That's Caring": {
-      "count": 135,
+      "count": 136,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-05"
-    },
-    "The MVP": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "The Salvation Army": {
-      "count": 112,
+      "count": 113,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-05"
-    },
-    "The Star-Spangled Banner": {
-      "count": 17,
-      "first_seen": "2026-09-30",
-      "last_seen": "2026-10-06"
-    },
-    "The Sucker Sneak": {
-      "count": 15,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-06"
-    },
-    "The Sun-Times": {
-      "count": 121,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06"
-    },
-    "Theo Benedet": {
-      "count": 11,
-      "first_seen": "2026-10-02",
-      "last_seen": "2026-10-06"
-    },
-    "Tim Brown": {
-      "count": 4,
-      "first_seen": "2026-10-02",
-      "last_seen": "2026-10-06"
-    },
-    "Travis Kelce": {
-      "count": 42,
-      "first_seen": "2026-09-04",
-      "last_seen": "2026-10-06"
-    },
-    "Tyleik Williams": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Tyler Huntley": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Tyrique Stevenson": {
-      "count": 65,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Tyson Bagent": {
       "count": 1538,
@@ -1406,24 +966,24 @@
       "last_seen": "2026-11-21"
     },
     "UK Grand Tour": {
-      "count": 562,
+      "count": 563,
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "USAA The": {
-      "count": 89,
+      "count": 90,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "USAA. The": {
-      "count": 89,
+      "count": 90,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "United Kingdom": {
-      "count": 573,
+      "count": 574,
       "first_seen": "2026-09-18",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "United Kingdom Last": {
       "count": 1,
@@ -1435,25 +995,10 @@
       "first_seen": "2026-10-17",
       "last_seen": "2026-11-27"
     },
-    "Use BetMGM": {
-      "count": 11,
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-10-06"
-    },
-    "Use DraftKings": {
-      "count": 8,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
-    },
-    "Vic Fangio": {
-      "count": 22,
-      "first_seen": "2026-09-25",
-      "last_seen": "2026-10-06"
-    },
     "Virginia Halas McCaskey": {
-      "count": 91,
+      "count": 92,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Walter Payton Center": {
       "count": 107,
@@ -1465,68 +1010,38 @@
       "first_seen": "2026-09-08",
       "last_seen": "2026-11-06"
     },
-    "Will Shipley": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "With Caleb Williams": {
-      "count": 21,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
-    },
     "World War II": {
-      "count": 70,
+      "count": 71,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Xavier Woods": {
       "count": 238,
       "first_seen": "2026-09-03",
       "last_seen": "2026-12-01"
     },
-    "Yahoo Fantasy Death": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Young Bussey": {
-      "count": 70,
+      "count": 71,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Zavier Scott": {
-      "count": 395,
+      "count": 396,
       "first_seen": "2026-10-10",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Zavier Scott The": {
-      "count": 261,
+      "count": 262,
       "first_seen": "2026-10-10",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Zavion Thomas": {
-      "count": 283,
+      "count": 284,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     }
   },
   "Detroit Lions": {
-    "Aaron Donald": {
-      "count": 15,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
-    "Aaron Donald's": {
-      "count": 4,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
-    "Aaron Rodgers": {
-      "count": 16,
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-10-06"
-    },
     "Ahmed Hassanein": {
       "count": 60,
       "first_seen": "2026-09-25",
@@ -1538,9 +1053,9 @@
       "last_seen": "2026-11-22"
     },
     "Alim McNeill": {
-      "count": 373,
+      "count": 374,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Alim McNeill's": {
       "count": 32,
@@ -1548,9 +1063,9 @@
       "last_seen": "2026-11-11"
     },
     "Amon-Ra St. Brown": {
-      "count": 581,
+      "count": 582,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Amon-Ra St. Brown's": {
       "count": 32,
@@ -1572,25 +1087,15 @@
       "first_seen": "2026-10-04",
       "last_seen": "2026-10-09"
     },
-    "Ben Johnson": {
-      "count": 38,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
-    "Bijan Robinson": {
-      "count": 6,
-      "first_seen": "2026-09-30",
-      "last_seen": "2026-10-06"
-    },
     "Bijan Robinson's": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Bobby Wagner": {
-      "count": 17,
+      "count": 20,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Brian Branch": {
       "count": 391,
@@ -1598,19 +1103,14 @@
       "last_seen": "2026-11-11"
     },
     "Brock Wright": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Brooke Kirchhofer": {
-      "count": 174,
+      "count": 175,
       "first_seen": "2026-09-11",
-      "last_seen": "2026-12-05"
-    },
-    "Bryce Young": {
-      "count": 5,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Bucs Four Downs": {
       "count": 14,
@@ -1626,21 +1126,6 @@
       "count": 199,
       "first_seen": "2026-09-29",
       "last_seen": "2026-10-29"
-    },
-    "Caleb Williams": {
-      "count": 72,
-      "first_seen": "2026-09-20",
-      "last_seen": "2026-10-06"
-    },
-    "Cam Ward": {
-      "count": 4,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-06"
-    },
-    "CeeDee Lamb": {
-      "count": 6,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
     },
     "Chad Hepner": {
       "count": 14,
@@ -1658,9 +1143,9 @@
       "last_seen": "2026-11-17"
     },
     "Chuck Clark": {
-      "count": 196,
+      "count": 198,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Cornerback Khalil Dorsey": {
       "count": 16,
@@ -1683,9 +1168,9 @@
       "last_seen": "2026-12-03"
     },
     "D.J. Wonnum": {
-      "count": 213,
+      "count": 215,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "DJ Wonnum": {
       "count": 25,
@@ -1693,9 +1178,9 @@
       "last_seen": "2026-11-04"
     },
     "DJ Wonnum's": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Dan Campbell": {
       "count": 270,
@@ -1708,14 +1193,14 @@
       "last_seen": "2026-10-14"
     },
     "Dave Fipp": {
-      "count": 117,
+      "count": 118,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "David Shaw": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "DeAndre Carter": {
       "count": 68,
@@ -1727,20 +1212,15 @@
       "first_seen": "2026-10-23",
       "last_seen": "2026-10-28"
     },
-    "Death Leagues": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Derrick Barnes": {
-      "count": 110,
+      "count": 111,
       "first_seen": "2026-09-13",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Derrick Moore": {
-      "count": 224,
+      "count": 226,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Derrick Moore's": {
       "count": 15,
@@ -1752,20 +1232,10 @@
       "first_seen": "2026-09-03",
       "last_seen": "2026-11-04"
     },
-    "Dohnte Meyers": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Drew Petzing": {
-      "count": 153,
+      "count": 154,
       "first_seen": "2026-09-08",
-      "last_seen": "2026-12-05"
-    },
-    "Dylan Larkin": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "EDT. Here": {
       "count": 162,
@@ -1773,9 +1243,9 @@
       "last_seen": "2026-11-19"
     },
     "EST. Here": {
-      "count": 39,
+      "count": 40,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Ennis Rakestraw Jr": {
       "count": 34,
@@ -1797,25 +1267,15 @@
       "first_seen": "2026-09-14",
       "last_seen": "2026-11-27"
     },
-    "FanDuel Sportsbook": {
-      "count": 34,
-      "first_seen": "2026-09-05",
-      "last_seen": "2026-10-06"
-    },
-    "Fantasy Football": {
-      "count": 6,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
-    },
     "Feeding America": {
       "count": 14,
       "first_seen": "2026-10-27",
       "last_seen": "2026-11-01"
     },
     "Fipp Catch": {
-      "count": 115,
+      "count": 116,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Fired-up Dan Campbell": {
       "count": 15,
@@ -1826,11 +1286,6 @@
       "count": 102,
       "first_seen": "2026-09-14",
       "last_seen": "2026-11-20"
-    },
-    "Fred Zinkie": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Germany In": {
       "count": 16,
@@ -1843,14 +1298,14 @@
       "last_seen": "2026-11-06"
     },
     "Herb Brogan": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "High School Football": {
-      "count": 158,
+      "count": 159,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Hogan Hatten": {
       "count": 16,
@@ -1868,19 +1323,14 @@
       "last_seen": "2026-11-24"
     },
     "Isiah Pacheco": {
-      "count": 116,
+      "count": 119,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Isiah Pacheco's": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
-    },
-    "Ja'Marr Chase": {
-      "count": 20,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Jack Campbell": {
       "count": 175,
@@ -1892,15 +1342,10 @@
       "first_seen": "2026-11-01",
       "last_seen": "2026-11-09"
     },
-    "Jacob Saylors": {
-      "count": 80,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06"
-    },
     "Jahmyr Gibbs": {
-      "count": 1119,
+      "count": 1127,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jake Bates": {
       "count": 139,
@@ -1913,24 +1358,14 @@
       "last_seen": "2026-12-04"
     },
     "Jared Goff": {
-      "count": 1132,
+      "count": 1134,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jimmy Rolder": {
       "count": 61,
       "first_seen": "2026-10-02",
       "last_seen": "2026-11-07"
-    },
-    "Joey Porter Jr": {
-      "count": 55,
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-10-06"
-    },
-    "Jonathan Gannon": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Josh Lindeman": {
       "count": 27,
@@ -1942,20 +1377,15 @@
       "first_seen": "2026-09-08",
       "last_seen": "2026-12-03"
     },
-    "Justin Boone": {
-      "count": 8,
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-10-06"
-    },
     "K.J. Britt": {
       "count": 21,
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-30"
     },
     "KEY QUESTIONS": {
-      "count": 206,
+      "count": 207,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Kacy Rodgers": {
       "count": 15,
@@ -1973,14 +1403,9 @@
       "last_seen": "2026-10-14"
     },
     "Kelvin Sheppard": {
-      "count": 151,
+      "count": 152,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-05"
-    },
-    "Kenneth Walker III": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Kerby Joseph": {
       "count": 261,
@@ -2001,16 +1426,6 @@
       "count": 44,
       "first_seen": "2026-10-03",
       "last_seen": "2026-11-01"
-    },
-    "Kyle Monangai": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Lamar Jackson": {
-      "count": 26,
-      "first_seen": "2026-09-16",
-      "last_seen": "2026-10-06"
     },
     "Landon Grove": {
       "count": 17,
@@ -2037,20 +1452,10 @@
       "first_seen": "2026-11-26",
       "last_seen": "2026-12-03"
     },
-    "Matt LaFleur": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Mike Bilina": {
       "count": 15,
       "first_seen": "2026-10-20",
       "last_seen": "2026-10-25"
-    },
-    "Mike McCarthy": {
-      "count": 10,
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-10-06"
     },
     "Miles Frazier": {
       "count": 13,
@@ -2067,11 +1472,6 @@
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-17"
     },
-    "Myles Garrett": {
-      "count": 2,
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-10-06"
-    },
     "NFL's Executive Vice": {
       "count": 15,
       "first_seen": "2026-11-13",
@@ -2083,29 +1483,19 @@
       "last_seen": "2026-11-23"
     },
     "Nate Burleson": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "National Football League": {
       "count": 26,
       "first_seen": "2026-10-22",
       "last_seen": "2026-11-23"
     },
-    "Nick Sirianni": {
-      "count": 7,
-      "first_seen": "2026-10-03",
-      "last_seen": "2026-10-06"
-    },
     "Nick Whiteside": {
       "count": 15,
       "first_seen": "2026-10-09",
       "last_seen": "2026-10-14"
-    },
-    "OK Why": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "One Pride Worldwide": {
       "count": 14,
@@ -2117,11 +1507,6 @@
       "first_seen": "2026-09-03",
       "last_seen": "2026-11-20"
     },
-    "RJ Harvey": {
-      "count": 7,
-      "first_seen": "2026-09-24",
-      "last_seen": "2026-10-06"
-    },
     "Rich Haddad": {
       "count": 15,
       "first_seen": "2026-11-13",
@@ -2131,11 +1516,6 @@
       "count": 18,
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-19"
-    },
-    "Robert Saleh": {
-      "count": 2,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-06"
     },
     "Rock Ya-Sin": {
       "count": 14,
@@ -2157,35 +1537,15 @@
       "first_seen": "2026-10-20",
       "last_seen": "2026-10-25"
     },
-    "Saquon Barkley": {
-      "count": 8,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
-    },
-    "Saquon Barkley's": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "School Named": {
       "count": 73,
       "first_seen": "2026-10-06",
       "last_seen": "2026-11-01"
     },
-    "Scott Pianowski": {
-      "count": 8,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
-    },
     "Scott Smith": {
       "count": 13,
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-24"
-    },
-    "Sean McVay": {
-      "count": 22,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
     },
     "Sheila Hamp": {
       "count": 13,
@@ -2193,9 +1553,9 @@
       "last_seen": "2026-11-19"
     },
     "Sione Vaki": {
-      "count": 213,
+      "count": 214,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Sione Vaki's": {
       "count": 25,
@@ -2272,16 +1632,6 @@
       "first_seen": "2026-11-01",
       "last_seen": "2026-11-06"
     },
-    "The MVP": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "The Ticket": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Thomas Harper": {
       "count": 32,
       "first_seen": "2026-09-26",
@@ -2292,20 +1642,10 @@
       "first_seen": "2026-11-26",
       "last_seen": "2026-12-04"
     },
-    "Tight End": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Tim Brown": {
-      "count": 4,
-      "first_seen": "2026-10-02",
-      "last_seen": "2026-10-06"
-    },
     "Tim Twentyman": {
-      "count": 2248,
+      "count": 2253,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Tom Kennedy": {
       "count": 137,
@@ -2313,14 +1653,9 @@
       "last_seen": "2026-10-22"
     },
     "Tori McElhaney": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
-    },
-    "Travis Kelce": {
-      "count": 6,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Trevor Nowaske": {
       "count": 44,
@@ -2332,40 +1667,15 @@
       "first_seen": "2026-09-11",
       "last_seen": "2026-11-25"
     },
-    "Tyler Huntley": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Tyler Shough": {
-      "count": 15,
-      "first_seen": "2026-09-08",
-      "last_seen": "2026-10-06"
-    },
     "Tyrus Wheat": {
       "count": 15,
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-22"
     },
-    "Tyson Bagent": {
-      "count": 32,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
-    "Use BetMGM": {
-      "count": 23,
-      "first_seen": "2026-09-16",
-      "last_seen": "2026-10-06"
-    },
-    "Use DraftKings": {
-      "count": 23,
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-10-06"
-    },
     "Wagner Tim Twentyman": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "What Cisco": {
       "count": 15,
@@ -2382,11 +1692,6 @@
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-22"
     },
-    "Will Shipley": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Wu-Tang Clan": {
       "count": 15,
       "first_seen": "2026-11-01",
@@ -2397,15 +1702,10 @@
       "first_seen": "2026-11-01",
       "last_seen": "2026-11-06"
     },
-    "Yahoo Fantasy Death": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Year Herb Brogan": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     }
   },
   "Green Bay Packers": {
@@ -2414,25 +1714,10 @@
       "first_seen": "2026-09-09",
       "last_seen": "2026-11-11"
     },
-    "Aaron Donald": {
-      "count": 15,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
-    "Aaron Donald's": {
-      "count": 4,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
-    "Aaron Rodgers": {
-      "count": 29,
-      "first_seen": "2026-09-10",
-      "last_seen": "2026-10-06"
-    },
     "Adam Stenavich": {
-      "count": 680,
+      "count": 682,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Another Packers-Lions": {
       "count": 54,
@@ -2454,20 +1739,10 @@
       "first_seen": "2026-09-17",
       "last_seen": "2026-10-07"
     },
-    "Arch Manning": {
-      "count": 7,
-      "first_seen": "2026-09-09",
-      "last_seen": "2026-10-06"
-    },
     "Arron Mosby": {
-      "count": 211,
+      "count": 212,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
-    },
-    "Ashwaubenon High School": {
-      "count": 54,
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Award-winning Evan Williams": {
       "count": 75,
@@ -2485,14 +1760,9 @@
       "last_seen": "2026-11-23"
     },
     "Be Kaleb": {
-      "count": 35,
+      "count": 36,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-05"
-    },
-    "Ben Johnson": {
-      "count": 35,
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Ben Sirmans": {
       "count": 87,
@@ -2510,19 +1780,14 @@
       "last_seen": "2026-10-14"
     },
     "Blake Corum": {
-      "count": 26,
+      "count": 27,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Blake Martinez": {
-      "count": 68,
+      "count": 69,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
-    },
-    "Bo Melton": {
-      "count": 184,
-      "first_seen": "2026-09-11",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Bob Harlan": {
       "count": 56,
@@ -2530,14 +1795,14 @@
       "last_seen": "2026-11-15"
     },
     "Bobby Babich": {
-      "count": 50,
+      "count": 51,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Brad Selman": {
-      "count": 58,
+      "count": 59,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Brandon Cisse": {
       "count": 392,
@@ -2549,75 +1814,35 @@
       "first_seen": "2026-09-03",
       "last_seen": "2026-11-24"
     },
-    "Brian Branch": {
-      "count": 8,
-      "first_seen": "2026-09-12",
-      "last_seen": "2026-10-06"
-    },
     "Brian Flores": {
-      "count": 80,
+      "count": 81,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Brock Pahlow": {
       "count": 60,
       "first_seen": "2026-09-23",
       "last_seen": "2026-10-13"
     },
-    "Bryce Young": {
-      "count": 6,
-      "first_seen": "2026-09-20",
-      "last_seen": "2026-10-06"
-    },
     "Bubba Franks": {
       "count": 57,
       "first_seen": "2026-10-08",
       "last_seen": "2026-10-27"
-    },
-    "Bucs As": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "By The Numbers": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "CT Previously": {
       "count": 59,
       "first_seen": "2026-09-29",
       "last_seen": "2026-10-18"
     },
-    "Caleb Williams": {
-      "count": 77,
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-10-06"
-    },
     "Cam Achord": {
-      "count": 710,
+      "count": 712,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
-    },
-    "Cam Ward": {
-      "count": 4,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Carbone Cancer Center": {
       "count": 113,
       "first_seen": "2026-09-30",
       "last_seen": "2026-10-20"
-    },
-    "CeeDee Lamb": {
-      "count": 6,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
-    },
-    "CeeDee Lamb's": {
-      "count": 3,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
     },
     "Championship Tournament": {
       "count": 74,
@@ -2625,24 +1850,24 @@
       "last_seen": "2026-11-30"
     },
     "Chris Berman": {
-      "count": 35,
+      "count": 36,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Chris Brooks": {
-      "count": 197,
+      "count": 198,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Chris McClellan": {
-      "count": 11,
+      "count": 12,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Christian Watson": {
-      "count": 468,
+      "count": 469,
       "first_seen": "2026-09-13",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Christy Policy": {
       "count": 60,
@@ -2650,14 +1875,9 @@
       "last_seen": "2026-11-23"
     },
     "Coleman Owen": {
-      "count": 161,
+      "count": 162,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-05"
-    },
-    "College NIL Deals": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Cordell Volson": {
       "count": 122,
@@ -2665,9 +1885,9 @@
       "last_seen": "2026-10-18"
     },
     "D.J. Johnson": {
-      "count": 40,
+      "count": 41,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Dak Prescott": {
       "count": 75,
@@ -2679,25 +1899,20 @@
       "first_seen": "2026-09-09",
       "last_seen": "2026-11-09"
     },
-    "Dan Campbell": {
-      "count": 10,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
     "Dani Dennis-Sutton": {
       "count": 57,
       "first_seen": "2026-10-01",
       "last_seen": "2026-10-20"
     },
     "Daniel Bullocks": {
-      "count": 50,
+      "count": 51,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Daniel Whelan": {
-      "count": 11,
+      "count": 12,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Darnell Wiltz": {
       "count": 56,
@@ -2705,19 +1920,14 @@
       "last_seen": "2026-10-08"
     },
     "David Blay Jr": {
-      "count": 55,
+      "count": 56,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "DeMarcus Covington": {
-      "count": 50,
+      "count": 51,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
-    },
-    "Death Leagues": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Derrik Maye": {
       "count": 56,
@@ -2734,30 +1944,10 @@
       "first_seen": "2026-10-01",
       "last_seen": "2026-10-20"
     },
-    "Dohnte Meyers": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Domani Jackson": {
-      "count": 54,
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-10-06"
-    },
-    "Donovan Jennings": {
-      "count": 5,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
-    "Dr. Christopher Davis": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Drake Dabney": {
-      "count": 132,
+      "count": 133,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Drake Maye": {
       "count": 105,
@@ -2770,9 +1960,9 @@
       "last_seen": "2026-11-14"
     },
     "Ed Policy": {
-      "count": 179,
+      "count": 180,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Edgerrin Cooper": {
       "count": 403,
@@ -2785,24 +1975,14 @@
       "last_seen": "2026-10-23"
     },
     "Editor Mike Spofford": {
-      "count": 681,
+      "count": 684,
       "first_seen": "2026-09-09",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Elijah Culp": {
       "count": 62,
       "first_seen": "2026-10-13",
       "last_seen": "2026-11-03"
-    },
-    "Ellen Manning": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Eric Johnson II": {
-      "count": 64,
-      "first_seen": "2026-09-16",
-      "last_seen": "2026-10-06"
     },
     "Evan Williams": {
       "count": 319,
@@ -2824,15 +2004,10 @@
       "first_seen": "2026-11-09",
       "last_seen": "2026-12-03"
     },
-    "Fantasy Football": {
-      "count": 6,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
-    },
     "FedEx Air": {
-      "count": 194,
+      "count": 195,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "FedEx Air Player": {
       "count": 181,
@@ -2840,14 +2015,9 @@
       "last_seen": "2026-12-03"
     },
     "Festival Foods": {
-      "count": 91,
+      "count": 92,
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-05"
-    },
-    "Film Room": {
-      "count": 90,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Flag Football": {
       "count": 63,
@@ -2855,24 +2025,14 @@
       "last_seen": "2026-11-26"
     },
     "Fleet Farm": {
-      "count": 127,
+      "count": 128,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-05"
-    },
-    "Football Power Index": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Frank Winters": {
       "count": 54,
       "first_seen": "2026-10-27",
       "last_seen": "2026-11-14"
-    },
-    "Fred Zinkie": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Gemeinsamen Pop-up-store": {
       "count": 61,
@@ -2880,44 +2040,39 @@
       "last_seen": "2026-10-26"
     },
     "Gilman High School": {
-      "count": 52,
+      "count": 53,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Ground Player": {
-      "count": 194,
+      "count": 195,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Haggai Ndubuisi": {
-      "count": 52,
+      "count": 53,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Hamilton High School": {
-      "count": 70,
+      "count": 71,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Harlan Plaza": {
-      "count": 28,
+      "count": 29,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "High School": {
-      "count": 664,
+      "count": 667,
       "first_seen": "2026-09-09",
-      "last_seen": "2026-12-05"
-    },
-    "Humann. For": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Hy-Vee Plaza": {
-      "count": 56,
+      "count": 57,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "If Packers-Bears": {
       "count": 57,
@@ -2930,24 +2085,14 @@
       "last_seen": "2026-11-26"
     },
     "Isaiah McDuffie": {
-      "count": 104,
+      "count": 105,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-05"
-    },
-    "Isaiah Neyor": {
-      "count": 54,
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-10-06"
-    },
-    "Ja'Marr Chase": {
-      "count": 11,
-      "first_seen": "2026-09-26",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Jack Dingle": {
-      "count": 70,
+      "count": 71,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jacob Monk": {
       "count": 127,
@@ -2965,9 +2110,9 @@
       "last_seen": "2026-10-17"
     },
     "Jason Pinnock": {
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jason Vrable": {
       "count": 87,
@@ -2975,9 +2120,9 @@
       "last_seen": "2026-11-23"
     },
     "Javon Bullard": {
-      "count": 126,
+      "count": 127,
       "first_seen": "2026-09-14",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Javon Hargrave": {
       "count": 270,
@@ -2999,20 +2144,10 @@
       "first_seen": "2026-09-30",
       "last_seen": "2026-10-19"
     },
-    "Jessie Bates": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Joel Nellis": {
       "count": 63,
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-25"
-    },
-    "Joey Porter Jr": {
-      "count": 23,
-      "first_seen": "2026-09-25",
-      "last_seen": "2026-10-06"
     },
     "John Dunn": {
       "count": 87,
@@ -3025,9 +2160,9 @@
       "last_seen": "2026-11-15"
     },
     "Johnny Jolly": {
-      "count": 68,
+      "count": 69,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Johnsonville Tailgate Village": {
       "count": 158,
@@ -3040,14 +2175,14 @@
       "last_seen": "2026-11-05"
     },
     "Jonathan Gannon": {
-      "count": 844,
+      "count": 846,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jordan Love": {
-      "count": 1315,
+      "count": 1321,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jordan Love's": {
       "count": 116,
@@ -3070,44 +2205,39 @@
       "last_seen": "2026-11-03"
     },
     "Josh Jacobs": {
-      "count": 423,
+      "count": 427,
       "first_seen": "2026-09-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Josh Whyle": {
-      "count": 61,
+      "count": 62,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-05"
-    },
-    "Justin Boone": {
-      "count": 14,
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Justin Friske": {
-      "count": 28,
+      "count": 29,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Justin Gumm": {
-      "count": 70,
+      "count": 71,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Kaleb Johnson": {
-      "count": 259,
+      "count": 261,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Karl Brooks": {
-      "count": 52,
+      "count": 53,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Karl Brooks You": {
-      "count": 41,
+      "count": 42,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Keisean Nixon": {
       "count": 295,
@@ -3118,11 +2248,6 @@
       "count": 55,
       "first_seen": "2026-09-17",
       "last_seen": "2026-10-07"
-    },
-    "Kenneth Walker III": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Kenny Fletcher Jr": {
       "count": 72,
@@ -3145,19 +2270,14 @@
       "last_seen": "2026-11-25"
     },
     "Kirk Cousins": {
-      "count": 65,
+      "count": 66,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Kristian Welch": {
       "count": 112,
       "first_seen": "2026-09-12",
       "last_seen": "2026-10-25"
-    },
-    "Kyle Monangai": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "LG Aaron Banks": {
       "count": 116,
@@ -3165,19 +2285,14 @@
       "last_seen": "2026-10-10"
     },
     "Laken Tomlinson": {
-      "count": 98,
+      "count": 99,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Laken Tomlinson Former": {
       "count": 56,
       "first_seen": "2026-09-28",
       "last_seen": "2026-10-16"
-    },
-    "Lamar Jackson": {
-      "count": 26,
-      "first_seen": "2026-09-16",
-      "last_seen": "2026-10-06"
     },
     "Long TD": {
       "count": 56,
@@ -3185,9 +2300,9 @@
       "last_seen": "2026-11-07"
     },
     "Lukas Van Ness": {
-      "count": 282,
+      "count": 283,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Luke Butkus": {
       "count": 87,
@@ -3210,9 +2325,9 @@
       "last_seen": "2026-11-04"
     },
     "Matt LaFleur": {
-      "count": 291,
+      "count": 293,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Matthew Golden": {
       "count": 315,
@@ -3230,9 +2345,9 @@
       "last_seen": "2026-11-04"
     },
     "Mazi Smith": {
-      "count": 59,
+      "count": 60,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-09"
+      "last_seen": "2026-12-06"
     },
     "Mekhi Becton": {
       "count": 121,
@@ -3250,9 +2365,9 @@
       "last_seen": "2026-10-19"
     },
     "Micah Parsons": {
-      "count": 522,
+      "count": 528,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Micah Parsons Head": {
       "count": 57,
@@ -3264,30 +2379,15 @@
       "first_seen": "2026-09-25",
       "last_seen": "2026-10-14"
     },
-    "Michael Penix": {
-      "count": 12,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
     "Mike Holmgren": {
       "count": 77,
       "first_seen": "2026-11-05",
       "last_seen": "2026-12-01"
     },
-    "Mike McCarthy": {
-      "count": 9,
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-10-06"
-    },
-    "Mike Vrabel's": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Mohamoud Diabate": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Month Second-round": {
       "count": 66,
@@ -3304,20 +2404,15 @@
       "first_seen": "2026-10-13",
       "last_seen": "2026-11-23"
     },
-    "Myles Garrett": {
-      "count": 21,
-      "first_seen": "2026-09-08",
-      "last_seen": "2026-10-06"
-    },
     "Nelson Toburen": {
       "count": 56,
       "first_seen": "2026-10-06",
       "last_seen": "2026-10-24"
     },
     "Network Health": {
-      "count": 320,
+      "count": 321,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Newcastle United": {
       "count": 54,
@@ -3325,24 +2420,19 @@
       "last_seen": "2026-10-15"
     },
     "Nick Barnett": {
-      "count": 21,
+      "count": 23,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Nick Niemann": {
-      "count": 68,
+      "count": 69,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Nick Niemann Special": {
-      "count": 68,
+      "count": 69,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
-    },
-    "Nick Sirianni": {
-      "count": 7,
-      "first_seen": "2026-10-03",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Nick Whalen": {
       "count": 60,
@@ -3359,20 +2449,15 @@
       "first_seen": "2026-10-26",
       "last_seen": "2026-11-03"
     },
-    "OK Why": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Once Bijan Robinson": {
       "count": 58,
       "first_seen": "2026-09-26",
       "last_seen": "2026-10-15"
     },
     "Operation Fan Mail'": {
-      "count": 320,
+      "count": 321,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Osseo-Fairchild High School": {
       "count": 56,
@@ -3380,9 +2465,9 @@
       "last_seen": "2026-11-16"
     },
     "Packers-Vikings Salute": {
-      "count": 67,
+      "count": 68,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Peshtigo High School": {
       "count": 56,
@@ -3390,9 +2475,9 @@
       "last_seen": "2026-11-09"
     },
     "Pewaukee High School": {
-      "count": 28,
+      "count": 29,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Phil Vandersea": {
       "count": 55,
@@ -3400,54 +2485,29 @@
       "last_seen": "2026-11-15"
     },
     "Pierre Strong Jr": {
-      "count": 171,
+      "count": 173,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Pumpkin Palooza": {
       "count": 112,
       "first_seen": "2026-09-10",
       "last_seen": "2026-11-03"
     },
-    "Quincy Skinner Jr": {
-      "count": 56,
-      "first_seen": "2026-09-16",
-      "last_seen": "2026-10-06"
-    },
-    "RJ Harvey": {
-      "count": 8,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
-    },
     "Razorbacks Ravensburg": {
       "count": 63,
       "first_seen": "2026-11-05",
       "last_seen": "2026-11-26"
     },
-    "Reactions The Bucs": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Robert Saleh": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Robin Rosemeyer": {
-      "count": 52,
+      "count": 53,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
-    },
-    "Rock Ya-Sin": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Ron Hopper": {
-      "count": 140,
+      "count": 142,
       "first_seen": "2026-09-09",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Ryan Longwell": {
       "count": 57,
@@ -3455,29 +2515,19 @@
       "last_seen": "2026-10-27"
     },
     "Salvation Army": {
-      "count": 32,
+      "count": 33,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Sam Siefkes": {
-      "count": 50,
+      "count": 51,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Santa Claus": {
-      "count": 50,
+      "count": 51,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
-    },
-    "Saquon Barkley": {
-      "count": 8,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
-    },
-    "Saquon Barkley's": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Savion Williams": {
       "count": 177,
@@ -3488,16 +2538,6 @@
       "count": 57,
       "first_seen": "2026-10-08",
       "last_seen": "2026-10-27"
-    },
-    "Scott Pianowski": {
-      "count": 11,
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-10-06"
-    },
-    "Sean McVay": {
-      "count": 30,
-      "first_seen": "2026-09-14",
-      "last_seen": "2026-10-06"
     },
     "Sean Rhyan": {
       "count": 112,
@@ -3515,19 +2555,14 @@
       "last_seen": "2026-10-13"
     },
     "Skyy Moore": {
-      "count": 120,
+      "count": 121,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Skyy Moore's": {
       "count": 60,
       "first_seen": "2026-09-21",
       "last_seen": "2026-10-11"
-    },
-    "SumerSports. Offense Last": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Surging Christian Watson": {
       "count": 61,
@@ -3535,9 +2570,9 @@
       "last_seen": "2026-11-03"
     },
     "T.J. Lang": {
-      "count": 21,
+      "count": 23,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "TBD But": {
       "count": 56,
@@ -3549,20 +2584,10 @@
       "first_seen": "2026-09-22",
       "last_seen": "2026-10-11"
     },
-    "Texas Longhorns Network": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Thanksgiving Eve": {
-      "count": 32,
+      "count": 33,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-05"
-    },
-    "The MVP": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Thrivent Winners": {
       "count": 57,
@@ -3579,25 +2604,20 @@
       "first_seen": "2026-10-27",
       "last_seen": "2026-11-15"
     },
-    "Tim Brown": {
-      "count": 4,
-      "first_seen": "2026-10-02",
-      "last_seen": "2026-10-06"
-    },
     "Tim Serum": {
       "count": 56,
       "first_seen": "2026-10-28",
       "last_seen": "2026-11-16"
     },
     "Titletown's Hy-Vee Plaza": {
-      "count": 56,
+      "count": 57,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Tom Jackson": {
-      "count": 35,
+      "count": 36,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Touchdown School": {
       "count": 269,
@@ -3605,19 +2625,14 @@
       "last_seen": "2026-12-03"
     },
     "Tramon Williams": {
-      "count": 49,
+      "count": 50,
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Travis Glover": {
       "count": 61,
       "first_seen": "2026-10-06",
       "last_seen": "2026-11-04"
-    },
-    "Travis Kelce": {
-      "count": 8,
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-10-06"
     },
     "Trey Smack": {
       "count": 170,
@@ -3644,35 +2659,15 @@
       "first_seen": "2026-10-24",
       "last_seen": "2026-11-11"
     },
-    "Tyleik Williams": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Tyler Huntley": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Tyler Sullivan": {
-      "count": 5,
-      "first_seen": "2026-09-30",
-      "last_seen": "2026-10-06"
-    },
-    "Tyson Bagent": {
-      "count": 32,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
     "U.S. Army": {
       "count": 59,
       "first_seen": "2026-09-25",
       "last_seen": "2026-10-14"
     },
     "U.S. Marine Corps": {
-      "count": 58,
+      "count": 59,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "USA Football": {
       "count": 57,
@@ -3689,20 +2684,10 @@
       "first_seen": "2026-09-17",
       "last_seen": "2026-10-07"
     },
-    "Use BetMGM": {
-      "count": 13,
-      "first_seen": "2026-09-24",
-      "last_seen": "2026-10-06"
-    },
-    "Use DraftKings": {
-      "count": 11,
-      "first_seen": "2026-09-24",
-      "last_seen": "2026-10-06"
-    },
     "Vince Oghobaase": {
-      "count": 50,
+      "count": 51,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Warren Brinson": {
       "count": 149,
@@ -3729,11 +2714,6 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-11-04"
     },
-    "Will Shipley": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Winter Jubilee Warm": {
       "count": 74,
       "first_seen": "2026-11-05",
@@ -3745,19 +2725,14 @@
       "last_seen": "2026-11-23"
     },
     "Xavier McKinney": {
-      "count": 389,
+      "count": 391,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-05"
-    },
-    "Yahoo Fantasy Death": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Year Friske": {
-      "count": 28,
+      "count": 29,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Young Manhood": {
       "count": 36,
@@ -3780,22 +2755,12 @@
       "last_seen": "2026-10-16"
     },
     "Zaire Franklin": {
-      "count": 252,
+      "count": 253,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     }
   },
   "Minnesota Vikings": {
-    "Aaron Donald": {
-      "count": 15,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
-    "Aaron Donald's": {
-      "count": 4,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
-    },
     "Aaron Jones": {
       "count": 60,
       "first_seen": "2026-09-03",
@@ -3806,20 +2771,10 @@
       "first_seen": "2026-10-11",
       "last_seen": "2026-10-13"
     },
-    "Aaron Rodgers": {
-      "count": 14,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
-    },
     "Activate Jordan Mason": {
       "count": 4,
       "first_seen": "2026-10-24",
       "last_seen": "2026-10-25"
-    },
-    "Adrian Hill": {
-      "count": 7,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Adrian Peterson": {
       "count": 137,
@@ -3861,11 +2816,6 @@
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-27"
     },
-    "Ben Johnson": {
-      "count": 47,
-      "first_seen": "2026-09-16",
-      "last_seen": "2026-10-06"
-    },
     "Bigger Impact": {
       "count": 11,
       "first_seen": "2026-10-22",
@@ -3875,11 +2825,6 @@
       "count": 3,
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-16"
-    },
-    "Bijan Robinson": {
-      "count": 3,
-      "first_seen": "2026-10-02",
-      "last_seen": "2026-10-06"
     },
     "Blake Brandel": {
       "count": 6,
@@ -3896,11 +2841,6 @@
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-22"
     },
-    "Blueprint The": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Bo Richter": {
       "count": 13,
       "first_seen": "2026-10-27",
@@ -3911,20 +2851,15 @@
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-17"
     },
-    "Brian Branch": {
-      "count": 3,
-      "first_seen": "2026-10-02",
-      "last_seen": "2026-10-06"
-    },
     "Brought Altitude": {
       "count": 6,
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-20"
     },
     "Bryce Young": {
-      "count": 13,
+      "count": 14,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Byron Murphy": {
       "count": 15,
@@ -3936,26 +2871,6 @@
       "first_seen": "2026-11-05",
       "last_seen": "2026-11-06"
     },
-    "CSC Reacts Survey": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Caesars Superdome": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Caleb Williams": {
-      "count": 77,
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-10-06"
-    },
-    "Cam Ward": {
-      "count": 4,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-06"
-    },
     "Career Interception": {
       "count": 9,
       "first_seen": "2026-10-25",
@@ -3965,11 +2880,6 @@
       "count": 48,
       "first_seen": "2026-09-09",
       "last_seen": "2026-11-09"
-    },
-    "CeeDee Lamb": {
-      "count": 6,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
     },
     "Chaos-Causing Efforts": {
       "count": 1,
@@ -3991,30 +2901,10 @@
       "first_seen": "2026-10-26",
       "last_seen": "2026-10-28"
     },
-    "Couple Doses": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "D'Wayne Eskridge": {
       "count": 4,
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-19"
-    },
-    "Dan Campbell": {
-      "count": 7,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-06"
-    },
-    "Dave Stefano": {
-      "count": 59,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06"
-    },
-    "Death Leagues": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Defense Dominates": {
       "count": 8,
@@ -4032,19 +2922,14 @@
       "last_seen": "2026-11-24"
     },
     "Defensive Line": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Devin Culp": {
       "count": 9,
       "first_seen": "2026-10-28",
       "last_seen": "2026-11-15"
-    },
-    "Dohnte Meyers": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "East Texas Legend": {
       "count": 23,
@@ -4057,29 +2942,19 @@
       "last_seen": "2026-11-15"
     },
     "Emerging Sport": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
-    },
-    "Eric Wilson The": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Expert Picks": {
-      "count": 90,
+      "count": 91,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Family History": {
       "count": 2,
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-15"
-    },
-    "Fantasy Football": {
-      "count": 6,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
     },
     "Fiery' Sideline Interactions": {
       "count": 11,
@@ -4116,35 +2991,15 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-04"
     },
-    "Fourth Quarter Is": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Franchise History": {
       "count": 3,
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-16"
     },
-    "Fred Zinkie": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Game-Day Glow": {
       "count": 3,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
-    },
-    "Gary Davenport": {
-      "count": 2,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
-    },
-    "Getting Defensive": {
-      "count": 2,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-10-06"
     },
     "Getting Open": {
       "count": 7,
@@ -4152,9 +3007,9 @@
       "last_seen": "2026-10-11"
     },
     "Girls Flag Football": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Giveaways Add Up": {
       "count": 3,
@@ -4211,11 +3066,6 @@
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-10"
     },
-    "Inactive Lists": {
-      "count": 15,
-      "first_seen": "2026-09-13",
-      "last_seen": "2026-10-06"
-    },
     "Includes Strong Start": {
       "count": 5,
       "first_seen": "2026-11-30",
@@ -4227,9 +3077,9 @@
       "last_seen": "2026-10-20"
     },
     "Intriguing QB Matchup": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Isaiah Rodgers": {
       "count": 18,
@@ -4251,35 +3101,20 @@
       "first_seen": "2026-10-20",
       "last_seen": "2026-10-22"
     },
-    "Ja'Marr Chase": {
-      "count": 8,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
-    },
     "Jake Golday": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Jalen Redmond": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "James Pierre": {
       "count": 6,
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-29"
-    },
-    "Jeff Seeman": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Jeff Seeman NFLRA": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Jerry Rice": {
       "count": 2,
@@ -4295,11 +3130,6 @@
       "count": 12,
       "first_seen": "2026-09-09",
       "last_seen": "2026-10-25"
-    },
-    "Joey Porter Jr": {
-      "count": 18,
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-10-06"
     },
     "Jordan Addison": {
       "count": 27,
@@ -4326,11 +3156,6 @@
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-12"
     },
-    "Justin Boone": {
-      "count": 14,
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-10-06"
-    },
     "Justin Jefferson": {
       "count": 112,
       "first_seen": "2026-09-03",
@@ -4346,11 +3171,6 @@
       "first_seen": "2026-10-13",
       "last_seen": "2026-10-14"
     },
-    "Kenneth Walker III": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Kevin O'Connell": {
       "count": 63,
       "first_seen": "2026-09-10",
@@ -4362,9 +3182,9 @@
       "last_seen": "2026-12-02"
     },
     "Kirk Cousins": {
-      "count": 76,
+      "count": 77,
       "first_seen": "2026-09-12",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Kirk Cousins Calm": {
       "count": 3,
@@ -4396,11 +3216,6 @@
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-01"
     },
-    "Kyle Monangai": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Kyler Murray": {
       "count": 197,
       "first_seen": "2026-09-03",
@@ -4416,11 +3231,6 @@
       "first_seen": "2026-10-25",
       "last_seen": "2026-10-26"
     },
-    "Lamar Jackson": {
-      "count": 26,
-      "first_seen": "2026-09-16",
-      "last_seen": "2026-10-06"
-    },
     "Levi Drake Rodriguez": {
       "count": 14,
       "first_seen": "2026-09-30",
@@ -4430,11 +3240,6 @@
       "count": 6,
       "first_seen": "2026-10-26",
       "last_seen": "2026-10-28"
-    },
-    "Matt LaFleur": {
-      "count": 23,
-      "first_seen": "2026-09-11",
-      "last_seen": "2026-10-06"
     },
     "Memorable Finish": {
       "count": 5,
@@ -4451,25 +3256,10 @@
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-20"
     },
-    "Micah Parsons": {
-      "count": 11,
-      "first_seen": "2026-09-25",
-      "last_seen": "2026-10-06"
-    },
     "Midseason Recognitions": {
       "count": 4,
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-13"
-    },
-    "Mike McCarthy": {
-      "count": 6,
-      "first_seen": "2026-10-02",
-      "last_seen": "2026-10-06"
-    },
-    "More Welcome": {
-      "count": 5,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
     },
     "Most Against": {
       "count": 8,
@@ -4491,11 +3281,6 @@
       "first_seen": "2026-10-23",
       "last_seen": "2026-10-26"
     },
-    "Myles Garrett": {
-      "count": 9,
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-10-06"
-    },
     "Myles Price": {
       "count": 62,
       "first_seen": "2026-09-27",
@@ -4516,16 +3301,6 @@
       "first_seen": "2026-10-26",
       "last_seen": "2026-10-27"
     },
-    "National Football League": {
-      "count": 14,
-      "first_seen": "2026-09-12",
-      "last_seen": "2026-10-06"
-    },
-    "Nick Sirianni": {
-      "count": 7,
-      "first_seen": "2026-10-03",
-      "last_seen": "2026-10-06"
-    },
     "Nolan Teasley": {
       "count": 37,
       "first_seen": "2026-09-03",
@@ -4540,11 +3315,6 @@
       "count": 5,
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-18"
-    },
-    "OK Why": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Odell Beckham": {
       "count": 5,
@@ -4571,11 +3341,6 @@
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-18"
     },
-    "Offense Disappears Again": {
-      "count": 5,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
-    },
     "Offense Struggles": {
       "count": 5,
       "first_seen": "2026-11-02",
@@ -4586,20 +3351,10 @@
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-10"
     },
-    "Offensive Line Despite": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Oklahoma Sooners Phenom": {
       "count": 26,
       "first_seen": "2026-10-14",
       "last_seen": "2026-11-04"
-    },
-    "Open Threads": {
-      "count": 102,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06"
     },
     "Part II": {
       "count": 26,
@@ -4612,9 +3367,9 @@
       "last_seen": "2026-11-04"
     },
     "Peaceful Celebration": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Place Bo Richter": {
       "count": 4,
@@ -4652,19 +3407,14 @@
       "last_seen": "2026-11-16"
     },
     "Punchouts Accompanying Progress": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Quarter Lockdown": {
       "count": 6,
       "first_seen": "2026-10-25",
       "last_seen": "2026-10-27"
-    },
-    "RJ Harvey": {
-      "count": 8,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-10-06"
     },
     "Rapid Pace": {
       "count": 2,
@@ -4672,9 +3422,9 @@
       "last_seen": "2026-11-10"
     },
     "Rare Visit": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Re-Sign Natrone Brooks": {
       "count": 6,
@@ -4706,11 +3456,6 @@
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-14"
     },
-    "Robert Saleh": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Rock Solid": {
       "count": 10,
       "first_seen": "2026-10-23",
@@ -4721,40 +3466,15 @@
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-18"
     },
-    "Rock Ya-Sin": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Same Place": {
       "count": 5,
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-06"
     },
-    "Saquon Barkley": {
-      "count": 8,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
-    },
-    "Saquon Barkley's": {
-      "count": 3,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "School League's Recognition": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05"
-    },
-    "Scott Pianowski": {
-      "count": 11,
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-10-06"
-    },
-    "Sean McVay": {
-      "count": 25,
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-10-06"
+      "last_seen": "2026-12-06"
     },
     "Season's First Quarter": {
       "count": 8,
@@ -4841,20 +3561,10 @@
       "first_seen": "2026-10-04",
       "last_seen": "2026-10-26"
     },
-    "T.J. Hockenson Records": {
-      "count": 4,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
-    },
     "T.J. Hockenson Reliable": {
       "count": 10,
       "first_seen": "2026-10-23",
       "last_seen": "2026-10-26"
-    },
-    "Tallysight. First": {
-      "count": 5,
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-10-06"
     },
     "Thanksgiving Meals": {
       "count": 3,
@@ -4866,25 +3576,10 @@
       "first_seen": "2026-10-20",
       "last_seen": "2026-10-22"
     },
-    "The MVP": {
-      "count": 2,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Tight Scores": {
       "count": 10,
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-22"
-    },
-    "Tim Brown": {
-      "count": 4,
-      "first_seen": "2026-10-02",
-      "last_seen": "2026-10-06"
-    },
-    "Travis Kelce": {
-      "count": 8,
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-10-06"
     },
     "Trevor Keegan": {
       "count": 5,
@@ -4892,9 +3587,9 @@
       "last_seen": "2026-11-05"
     },
     "Turner's Aggressive Plays": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "Turner's Instant Pressure": {
       "count": 6,
@@ -4910,31 +3605,6 @@
       "count": 6,
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-28"
-    },
-    "Tyleik Williams": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Tyler Forness": {
-      "count": 53,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-10-06"
-    },
-    "Tyler Huntley": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Tyler Shough": {
-      "count": 7,
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-10-06"
-    },
-    "Tyson Bagent": {
-      "count": 32,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-10-06"
     },
     "Unique Rematch Against": {
       "count": 11,
@@ -4971,16 +3641,6 @@
       "first_seen": "2026-09-27",
       "last_seen": "2026-10-09"
     },
-    "Will Reichard's": {
-      "count": 4,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
-    "Will Shipley": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
-    },
     "Win Over": {
       "count": 24,
       "first_seen": "2026-09-14",
@@ -4990,11 +3650,6 @@
       "count": 6,
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-29"
-    },
-    "Yahoo Fantasy Death": {
-      "count": 1,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06"
     },
     "Year Known": {
       "count": 3,
