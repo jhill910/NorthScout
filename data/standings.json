@@ -1,15 +1,25 @@
 {
-  "fetched_at": "2026-12-13T09:02:08Z",
+  "fetched_at": "2026-12-14T02:23:00Z",
   "source": "ESPN",
   "teams": {
     "Chicago Bears": {
       "abbr": "CHI",
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0,
-      "record": "10-2",
-      "point_diff": 87,
-      "streak": 7.0,
+      "record": "11-2",
+      "point_diff": 93,
+      "streak": 8.0,
+      "division_record": 0.0
+    },
+    "Detroit Lions": {
+      "abbr": "DET",
+      "wins": 10,
+      "losses": 3,
+      "ties": 0,
+      "record": "10-3",
+      "point_diff": 79,
+      "streak": 2.0,
       "division_record": 0.0
     },
     "Minnesota Vikings": {
@@ -20,16 +30,6 @@
       "record": "10-3",
       "point_diff": 53,
       "streak": 3.0,
-      "division_record": 0.0
-    },
-    "Detroit Lions": {
-      "abbr": "DET",
-      "wins": 9,
-      "losses": 3,
-      "ties": 0,
-      "record": "9-3",
-      "point_diff": 72,
-      "streak": 1.0,
       "division_record": 0.0
     },
     "Green Bay Packers": {
