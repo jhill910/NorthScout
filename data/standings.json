@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-19T23:48:44Z",
+  "fetched_at": "2026-12-20T16:00:04Z",
   "source": "ESPN",
   "teams": {
     "Chicago Bears": {
       "abbr": "CHI",
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "record": "11-2",
-      "point_diff": 93,
-      "streak": 8.0,
+      "record": "11-3",
+      "point_diff": 87,
+      "streak": -1.0,
       "division_record": 0.0
     },
     "Detroit Lions": {
