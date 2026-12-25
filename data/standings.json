@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-25T17:31:30Z",
+  "fetched_at": "2026-12-25T23:13:46Z",
   "source": "ESPN",
   "teams": {
     "Chicago Bears": {
       "abbr": "CHI",
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "ties": 0,
-      "record": "11-3",
-      "point_diff": 87,
-      "streak": -1.0,
+      "record": "12-3",
+      "point_diff": 89,
+      "streak": 1.0,
       "division_record": 0.0
     },
     "Detroit Lions": {
@@ -35,11 +35,11 @@
     "Green Bay Packers": {
       "abbr": "GB",
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "record": "8-6",
-      "point_diff": 23,
-      "streak": 1.0,
+      "record": "8-7",
+      "point_diff": 21,
+      "streak": -1.0,
       "division_record": 0.0
     }
   }
