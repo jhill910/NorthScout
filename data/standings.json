@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T00:31:28Z",
+  "fetched_at": "2026-12-27T17:17:51Z",
   "source": "ESPN",
   "teams": {
     "Chicago Bears": {
@@ -25,11 +25,11 @@
     "Minnesota Vikings": {
       "abbr": "MIN",
       "wins": 10,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "record": "10-4",
-      "point_diff": 50,
-      "streak": -1.0,
+      "record": "10-5",
+      "point_diff": 43,
+      "streak": -2.0,
       "division_record": 0.0
     },
     "Green Bay Packers": {
