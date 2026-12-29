@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T03:34:21Z",
+  "fetched_at": "2026-12-29T18:39:06Z",
   "source": "ESPN",
   "teams": {
     "Chicago Bears": {
@@ -14,12 +14,12 @@
     },
     "Detroit Lions": {
       "abbr": "DET",
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "ties": 0,
-      "record": "11-3",
-      "point_diff": 82,
-      "streak": 3.0,
+      "record": "12-3",
+      "point_diff": 89,
+      "streak": 4.0,
       "division_record": 0.0
     },
     "Minnesota Vikings": {
